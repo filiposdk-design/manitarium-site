@@ -135,15 +135,14 @@ function initReveal() {
   const STEP = 100;
   const MAX_STEPS = 6;
   const SETTLE = 1500;
-  let queue = [];
-  let frame = 0;
-
-  const flush = () => {
-    frame = 0;
-    const wave = queue
-      .map((el) => ({ el, rect: el.getBoundingClientRect() }))
+  /* One observer callback = one wave: the browser delivers everything that
+     crossed the threshold in the same frame together. Revealing directly
+     here (no extra animation-frame wait) means content can never get stuck
+     hidden in a tab where frames are paused. */
+  const reveal = (entries) => {
+    const wave = entries
+      .map((entry) => ({ el: entry.target, rect: entry.boundingClientRect }))
       .sort((a, b) => Math.round(a.rect.top - b.rect.top) || a.rect.left - b.rect.left);
-    queue = [];
 
     wave.forEach(({ el }, index) => {
       const delay = Math.min(index, MAX_STEPS) * STEP;
@@ -158,12 +157,9 @@ function initReveal() {
 
   const observer = new IntersectionObserver(
     (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        observer.unobserve(entry.target);
-        queue.push(entry.target);
-      });
-      if (queue.length && !frame) frame = window.requestAnimationFrame(flush);
+      const entering = entries.filter((entry) => entry.isIntersecting);
+      entering.forEach((entry) => observer.unobserve(entry.target));
+      if (entering.length) reveal(entering);
     },
     { rootMargin: "0px 0px -10% 0px", threshold: 0.1 }
   );
@@ -224,18 +220,20 @@ function initCountUp() {
   if (!items.length) return;
   if (prefersReducedMotion || !("IntersectionObserver" in window)) return;
 
-  const easeOutExpo = (t) => (t === 1 ? 1 : 1 - Math.pow(2, -10 * t));
+  /* Cubic rather than expo: short ranges (2000 → 2013) visibly roll
+     through their digits instead of jumping to the last one. */
+  const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
 
   const run = (el) => {
     const to = Number(el.dataset.count);
     const from = Number(el.dataset.countFrom || 0);
-    const duration = Number(el.dataset.countDuration || 1400);
+    const duration = Number(el.dataset.countDuration || 1600);
     if (!Number.isFinite(to) || !Number.isFinite(from)) return;
     const start = performance.now();
 
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
-      el.textContent = String(Math.round(from + (to - from) * easeOutExpo(progress)));
+      el.textContent = String(Math.round(from + (to - from) * easeOutCubic(progress)));
       if (progress < 1) window.requestAnimationFrame(tick);
     };
 
