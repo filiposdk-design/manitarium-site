@@ -255,28 +255,65 @@ function initCountUp() {
   items.forEach((el) => observer.observe(el));
 }
 
-/* ---------- Delivery rings draw-in ---------- */
-function initRings() {
-  const rings = document.querySelector(".rings");
-  if (!rings) return;
+/* ---------- Delivery zones: map ⇄ fee table ----------
+   Hovering, focusing or tapping a table row lights its band on the map and
+   lists that zone's areas under it; pointing at a band on the map does the
+   same in reverse. The last zone chosen stays selected. */
+function initZones() {
+  const card = document.querySelector("[data-zone-card]");
+  const table = document.querySelector("[data-zone-table]");
+  if (!card || !table) return;
 
-  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-    rings.classList.add("is-drawn");
-    return;
+  const rows = Array.from(table.querySelectorAll("tbody tr[data-zone]"));
+  const caption = card.querySelector("[data-zone-caption]");
+  const map = card.querySelector(".zone-map");
+  let active = null;
+
+  const setActive = (zone) => {
+    if (!zone || zone === active) return;
+    const row = rows.find((r) => r.dataset.zone === zone);
+    if (!row) return;
+    active = zone;
+    card.dataset.active = zone;
+    rows.forEach((r) => r.classList.toggle("is-active", r === row));
+
+    if (caption) {
+      caption.replaceChildren();
+      const swatch = document.createElement("span");
+      swatch.className = "zone-swatch";
+      swatch.dataset.zone = zone;
+      swatch.setAttribute("aria-hidden", "true");
+      const text = document.createElement("span");
+      const strong = document.createElement("strong");
+      strong.textContent = row.dataset.label || "";
+      text.append(strong, document.createTextNode(` ${row.dataset.areas || ""}`));
+      caption.append(swatch, text);
+    }
+  };
+
+  rows.forEach((row) => {
+    const pick = () => setActive(row.dataset.zone);
+    row.addEventListener("pointerenter", pick);
+    row.addEventListener("focus", pick);
+    row.addEventListener("click", pick);
+    row.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        pick();
+      }
+    });
+  });
+
+  if (map) {
+    const fromMap = (event) => {
+      const el = event.target instanceof Element ? event.target.closest("[data-zone]") : null;
+      if (el) setActive(el.dataset.zone);
+    };
+    map.addEventListener("pointermove", fromMap, { passive: true });
+    map.addEventListener("click", fromMap);
   }
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          rings.classList.add("is-drawn");
-          observer.disconnect();
-        }
-      });
-    },
-    { threshold: 0.35 }
-  );
-  observer.observe(rings);
+  setActive("1");
 }
 
 /* ---------- FAQ: grid-row expansion (0fr → 1fr) ----------
@@ -514,7 +551,7 @@ initReveal();
 initSheen();
 initSpotlight();
 initCountUp();
-initRings();
+initZones();
 initAccordion();
 initWholesaleForm();
 initYear();
