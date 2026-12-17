@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Manitarium · Επιλεγμένα άγρια και καλλιεργημένα μανιτάρια</title>
+  <link rel="preload" as="image" href="assets/img/hero-poster.webp" fetchpriority="high">
   <meta name="theme-color" content="#f7f3ea">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,8 +74,16 @@
     <!-- 2. Hero -->
     <section class="hero--image" aria-labelledby="hero-title">
       <div class="hero-bg">
-        <img src="https://www.manitariumshop.com/cdn/shop/files/image.png?v=1791317716&amp;width=1600" alt="Ποικιλία μανιταριών, maitake, shiitake και κοράλι, σε σκούρο φόντο" width="1382" height="921" fetchpriority="high">
+        <video class="hero-video" muted loop playsinline preload="none" poster="assets/img/hero-poster.webp" aria-hidden="true" data-hero-video>
+          <source src="assets/video/hero-960.mp4" type="video/mp4" media="(max-width: 767px)">
+          <source src="assets/video/hero.webm" type="video/webm">
+          <source src="assets/video/hero.mp4" type="video/mp4">
+        </video>
       </div>
+      <button class="hero-motion-toggle" type="button" aria-pressed="false" aria-label="Παύση βίντεο" data-hero-toggle hidden>
+        <i data-lucide="pause" class="icon-pause" aria-hidden="true"></i>
+        <i data-lucide="play" class="icon-play" aria-hidden="true"></i>
+      </button>
       <div class="container">
         <div class="hero-copy">
           <p class="eyebrow" data-reveal>ΣΥΛΛΕΚΤΕΣ ΑΓΡΙΩΝ ΜΑΝΙΤΑΡΙΩΝ ΑΠΟ ΤΟ 2013</p>

@@ -3840,3 +3840,90 @@ figcaption {
   .delivery-grid .facts { order: 5; }
   .delivery-grid .fine-print { order: 6; }
 }
+
+/* ==========================================================================
+   29. Hero video
+   Loops forward-then-back, so there is never a visible cut. The poster frame
+   paints first; the video only loads and plays when motion is allowed.
+   ========================================================================== */
+
+.hero--image .hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% center;
+  background: #1d1712 url("../img/hero-poster.webp") 70% center / cover no-repeat;
+}
+
+.hero-motion-toggle {
+  position: absolute;
+  right: var(--gutter);
+  bottom: var(--s-6);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--on-dark);
+  background: rgba(26, 20, 15, 0.45);
+  border: 1px solid rgba(247, 243, 234, 0.25);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition:
+    background-color var(--dur-base) var(--ease),
+    border-color var(--dur-base) var(--ease),
+    transform 500ms var(--ease-out);
+}
+
+.hero-motion-toggle[hidden] {
+  display: none;
+}
+
+.hero-motion-toggle svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+
+.hero-motion-toggle .icon-play,
+.hero-motion-toggle[aria-pressed="true"] .icon-pause {
+  display: none;
+}
+
+.hero-motion-toggle[aria-pressed="true"] .icon-play {
+  display: block;
+}
+
+.hero-motion-toggle:focus-visible {
+  outline: 2px solid var(--sand);
+  outline-offset: 3px;
+}
+
+.hero-motion-toggle:active {
+  transform: scale(0.94);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-motion-toggle:hover {
+    background: rgba(26, 20, 15, 0.7);
+    border-color: rgba(247, 243, 234, 0.5);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero--image .hero-video {
+    object-position: 82% center;
+    background-position: 82% center;
+  }
+
+  .hero-motion-toggle {
+    top: var(--s-4);
+    bottom: auto;
+    right: var(--s-4);
+    width: 40px;
+    height: 40px;
+  }
+}

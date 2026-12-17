@@ -255,6 +255,63 @@ function initCountUp() {
   items.forEach((el) => observer.observe(el));
 }
 
+/* ---------- Hero video ----------
+   Plays only when motion is welcome: not under reduced motion or Data
+   Saver (those visitors keep the still poster and can press play). Pauses
+   while the hero is off-screen to save battery, and the button lets anyone
+   stop it (WCAG 2.2.2, moving content longer than 5 seconds). */
+function initHeroVideo() {
+  const video = document.querySelector("[data-hero-video]");
+  if (!video) return;
+  const toggle = document.querySelector("[data-hero-toggle]");
+  const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+  let userPaused = prefersReducedMotion || saveData;
+  let inView = true;
+
+  const render = () => {
+    if (!toggle) return;
+    const paused = video.paused;
+    toggle.setAttribute("aria-pressed", paused ? "true" : "false");
+    toggle.setAttribute("aria-label", paused ? "Αναπαραγωγή βίντεο" : "Παύση βίντεο");
+  };
+
+  const play = () => {
+    if (video.preload !== "auto") video.preload = "auto";
+    const attempt = video.play();
+    if (attempt && typeof attempt.catch === "function") attempt.catch(render);
+  };
+
+  video.addEventListener("play", render);
+  video.addEventListener("pause", render);
+
+  if (toggle) {
+    toggle.hidden = false;
+    toggle.addEventListener("click", () => {
+      if (video.paused) {
+        userPaused = false;
+        play();
+      } else {
+        userPaused = true;
+        video.pause();
+      }
+    });
+  }
+
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(
+      (entries) => {
+        inView = entries[0].isIntersecting;
+        if (!inView) video.pause();
+        else if (!userPaused) play();
+      },
+      { threshold: 0.15 }
+    ).observe(video);
+  }
+
+  if (!userPaused) play();
+  render();
+}
+
 /* ---------- Delivery zones: map ⇄ fee table ----------
    Hovering, focusing or tapping a table row lights its band on the map and
    lists that zone's areas under it; pointing at a band on the map does the
@@ -551,6 +608,7 @@ initReveal();
 initSheen();
 initSpotlight();
 initCountUp();
+initHeroVideo();
 initZones();
 initAccordion();
 initWholesaleForm();
