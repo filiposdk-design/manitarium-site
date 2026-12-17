@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Manitarium · Επιλεγμένα άγρια και καλλιεργημένα μανιτάρια</title>
+  <meta name="theme-color" content="#f7f3ea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+  <!-- 0. Utility bar -->
+  <div class="utility-bar">
+    <div class="container">
+      <i data-lucide="truck" aria-hidden="true"></i>
+      <span class="long">Παράδοση σε 1–3 εργάσιμες · Δωρεάν έως 3 χλμ. από τη Νέα Ιωνία · Παραλαβή από το κατάστημα</span>
+      <span class="short">Δωρεάν παράδοση έως 3 χλμ. · 1–3 εργάσιμες</span>
+    </div>
+  </div>
+
+  <!-- 1. Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand brand-logo" href="index.html">
+        <img src="https://www.manitariumshop.com/cdn/shop/files/manitarium_logo_2.png?height=160&amp;v=1791316328" alt="Manitarium Shop" width="56" height="56">
+      </a>
+      <nav class="site-nav" aria-label="Κύρια πλοήγηση">
+        <ul>
+          <li><a class="nav-link" href="#story">Η ιστορία μας</a></li>
+          <li><a class="nav-link" href="#range">Μανιτάρια</a></li>
+          <li><a class="nav-link" href="epaggelmaties.html">Για επαγγελματίες</a></li>
+          <li><a class="nav-link" href="#contact">Επικοινωνία</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="https://www.manitariumshop.com/collections/all">E-shop <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Μενού" aria-hidden="true">
+    <div class="container mobile-menu-head">
+      <a class="brand brand-logo" href="index.html">
+        <img src="https://www.manitariumshop.com/cdn/shop/files/manitarium_logo_2.png?height=160&amp;v=1791316328" alt="Manitarium Shop" width="56" height="56">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Κλείσιμο μενού" data-menu-close>
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="container" aria-label="Μενού κινητού">
+      <ul>
+        <li><a href="#story" data-menu-link>Η ιστορία μας <i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+        <li><a href="#range" data-menu-link>Μανιτάρια <i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+        <li><a href="epaggelmaties.html" data-menu-link>Για επαγγελματίες <i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+        <li><a href="#contact" data-menu-link>Επικοινωνία <i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+      </ul>
+    </nav>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn--primary btn--block" href="https://www.manitariumshop.com/collections/all">Στο e-shop <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn--outline btn--block" href="tel:+306942286959"><i data-lucide="phone" aria-hidden="true"></i> 694 228 6959</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- 2. Hero -->
+    <section class="hero--image" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <img src="https://www.manitariumshop.com/cdn/shop/files/image.png?v=1791317716&amp;width=1600" alt="Ποικιλία μανιταριών, maitake, shiitake και κοράλι, σε σκούρο φόντο" width="1382" height="921" fetchpriority="high">
+      </div>
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>ΣΥΛΛΕΚΤΕΣ ΑΓΡΙΩΝ ΜΑΝΙΤΑΡΙΩΝ ΑΠΟ ΤΟ 2013</p>
+          <h1 class="display-1" id="hero-title" data-reveal style="--d:80ms">Μανιτάρια που δεν θα βρείτε <em>στο σούπερ μάρκετ.</em></h1>
+          <p class="lead" data-reveal style="--d:160ms">Άγρια από πιστοποιημένη συλλογή, φρέσκα ελληνικής καλλιέργειας και αποξηραμένα, διαλεγμένα ένα-ένα. Στην πόρτα σας σε 1–3 εργάσιμες, σε ακτίνα 15 χλμ. από τη Νέα Ιωνία.</p>
+          <div class="hero-actions" data-reveal style="--d:240ms">
+            <a class="btn btn--earth" href="https://www.manitariumshop.com/collections/all">Δείτε τα μανιτάρια της εβδομάδας <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            <a class="text-link" href="epaggelmaties.html">Είστε επαγγελματίας της εστίασης; <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="creds-wrap" aria-label="Γιατί Manitarium">
+      <div class="container">
+        <ul class="creds">
+          <li class="cred" data-reveal>
+            <i data-lucide="history" aria-hidden="true"></i>
+            <div><strong>Από το <span data-count="2013" data-count-from="2000">2013</span></strong><span>στη συλλογή άγριων μανιταριών</span></div>
+          </li>
+          <li class="cred" data-reveal style="--d:80ms">
+            <i data-lucide="badge-check" aria-hidden="true"></i>
+            <div><strong>Πιστοποιημένη συλλογή</strong><span>αυτοφυών μανιταριών</span></div>
+          </li>
+          <li class="cred" data-reveal style="--d:160ms">
+            <i data-lucide="sprout" aria-hidden="true"></i>
+            <div><strong>Ελληνική καλλιέργεια</strong><span>στα φρέσκα μας μανιτάρια</span></div>
+          </li>
+          <li class="cred" data-reveal style="--d:240ms">
+            <i data-lucide="tv" aria-hidden="true"></i>
+            <div><strong>Στην τηλεόραση</strong><span>«Ώρα για Φαγητό με την Αργυρώ»</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Two doors -->
+    <section class="section" aria-labelledby="doors-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>ΞΕΚΙΝΗΣΤΕ ΑΠΟ ΕΔΩ</p>
+          <h2 class="display-2 visually-hidden" id="doors-title">Για το σπίτι ή για την επιχείρησή σας</h2>
+        </div>
+        <div class="doors">
+          <a class="door" href="https://www.manitariumshop.com/collections/all" data-reveal>
+            <figure class="media ratio-3x2 media--product">
+              <img src="https://cdn.shopify.com/s/files/1/0951/7472/1872/files/manitarium-retouched-02-00.png?v=1793388808&amp;width=800" alt="Φρέσκα μανιτάρια Shimeji Manitarium σε συσκευασία" loading="lazy" width="800" height="800">
+            </figure>
+            <div class="door-body">
+              <h3 class="display-3">Για το σπίτι σας</h3>
+              <p>Φρέσκα, άγρια της εποχής και αποξηραμένα, για όσους μαγειρεύουν με μεράκι.</p>
+              <span class="arrow-link">Στο e-shop <i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+          <a class="door" href="epaggelmaties.html" data-reveal style="--d:120ms">
+            <figure class="media ratio-3x2 media--product">
+              <img src="https://cdn.shopify.com/s/files/1/0951/7472/1872/files/manitarium-king-oyster-retouched_a5b5ee93-3cfc-4078-9b73-bfe5a76e62ea.png?v=1793388886&amp;width=800" alt="Φρέσκα μανιτάρια King Oyster Manitarium σε συσκευασία" loading="lazy" width="800" height="800">
+            </figure>
+            <div class="door-body">
+              <h3 class="display-3">Για την κουζίνα σας</h3>
+              <p>Σταθερή προμήθεια για εστιατόρια, delicatessen και ξενοδοχεία, όλο τον χρόνο.</p>
+              <span class="arrow-link">Για επαγγελματίες <i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contrast -->
+    <section class="section section--alt" aria-labelledby="contrast-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-reveal>Η ΔΙΑΦΟΡΑ</p>
+          <h2 class="display-2" id="contrast-title" data-reveal>Τα περισσότερα μανιτάρια περνούν μέρες σε ένα πλαστικό κουτί. <em>Τα δικά μας, όχι.</em></h2>
+          <p class="lead" style="margin-top:24px" data-reveal>Στο ράφι βρίσκετε συνήθως τα ίδια δύο είδη, χωρίς προέλευση και χωρίς κανέναν να σας πει πώς να τα μαγειρέψετε. Εμείς ξέρουμε από πού έρχεται κάθε μανιτάρι, πότε μαζεύτηκε και τι του ταιριάζει στο τηγάνι.</p>
+        </div>
+        <div class="compare" data-reveal style="--d:120ms">
+          <table>
+            <caption class="visually-hidden">Σύγκριση σούπερ μάρκετ και Manitarium</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="visually-hidden">Κριτήριο</span></th>
+                <th scope="col">Σούπερ μάρκετ</th>
+                <th scope="col" class="is-us">Manitarium</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Ποικιλία</th>
+                <td class="them" data-label="Σούπερ μάρκετ">2–3 είδη, όλο τον χρόνο τα ίδια</td>
+                <td class="us" data-label="Manitarium"><span><i data-lucide="check" aria-hidden="true"></i>Πάνω από 20 είδη, άγρια ανάλογα με την εποχή</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Προέλευση</th>
+                <td class="them" data-label="Σούπερ μάρκετ">Συχνά άγνωστη</td>
+                <td class="us" data-label="Manitarium"><span><i data-lucide="check" aria-hidden="true"></i>Ξέρουμε ποιος τα μάζεψε ή τα καλλιέργησε</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Φρεσκάδα</th>
+                <td class="them" data-label="Σούπερ μάρκετ">Μέρες στη διακίνηση</td>
+                <td class="us" data-label="Manitarium"><span><i data-lucide="check" aria-hidden="true"></i>Στην πόρτα σας σε 1–3 εργάσιμες</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Άγρια μανιτάρια</th>
+                <td class="them" data-label="Σούπερ μάρκετ">Σπάνια, χωρίς έλεγχο</td>
+                <td class="us" data-label="Manitarium"><span><i data-lucide="check" aria-hidden="true"></i>Από πιστοποιημένη συλλογή</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Συμβουλή</th>
+                <td class="them" data-label="Σούπερ μάρκετ">Καμία</td>
+                <td class="us" data-label="Manitarium"><span><i data-lucide="check" aria-hidden="true"></i>Σας λέμε πώς να τα μαγειρέψετε</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Mechanism -->
+    <section class="section" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>ΠΩΣ ΦΤΑΝΟΥΝ ΣΕ ΕΣΑΣ</p>
+          <h2 class="display-2" id="process-title" data-reveal>Από το δάσος <em>στο πιάτο σας,</em> σε τέσσερα βήματα.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <figure class="media ratio-4x5">
+              <img src="assets/img/step-1-syllogi.webp" alt="Χέρι κόβει βολίτη με σουγιά στο βρύα του δάσους, δίπλα σε καλάθι" width="1280" height="1600" loading="lazy" decoding="async">
+            </figure>
+            <span class="step-num">01</span>
+            <h3 class="display-3">Συλλογή</h3>
+            <p>Τα άγρια μανιτάρια μαζεύονται στην εποχή τους από πιστοποιημένους συλλέκτες. Μόνο είδη που αναγνωρίζουμε με βεβαιότητα.</p>
+          </li>
+          <li class="step" data-reveal style="--d:80ms">
+            <figure class="media ratio-4x5">
+              <img src="assets/img/step-2-kalliergeia.webp" alt="Συστάδες πλευρώτους φυτρώνουν από κρεμαστούς σάκους υποστρώματος σε χώρο καλλιέργειας" width="1280" height="1600" loading="lazy" decoding="async">
+            </figure>
+            <span class="step-num">02</span>
+            <h3 class="display-3">Καλλιέργεια</h3>
+            <p>Τα φρέσκα Shiitake, Pleurotus και King Oyster έρχονται από ελληνικές καλλιέργειες, όλο τον χρόνο.</p>
+          </li>
+          <li class="step" data-reveal style="--d:160ms">
+            <figure class="media ratio-4x5">
+              <img src="assets/img/step-3-apoxiransi.webp" alt="Φέτες αποξηραμένου βολίτη σε ξύλινο δίσκο με σίτα" width="1280" height="1600" loading="lazy" decoding="async">
+            </figure>
+            <span class="step-num">03</span>
+            <h3 class="display-3">Διαλογή &amp; αποξήρανση</h3>
+            <p>Ελέγχουμε κάθε παρτίδα. Ό,τι δεν πουλιέται φρέσκο αποξηραίνεται στη σωστή στιγμή, για να κρατήσει το άρωμά του.</p>
+          </li>
+          <li class="step" data-reveal style="--d:240ms">
+            <figure class="media ratio-4x5">
+              <img src="assets/img/step-4-paradosi.webp" alt="Χάρτινη σακούλα με shiitake και King Oyster σε ξύλινο πάγκο, δίπλα σε κλειδιά και θυμάρι" width="1280" height="1600" loading="lazy" decoding="async">
+            </figure>
+            <span class="step-num">04</span>
+            <h3 class="display-3">Παράδοση</h3>
+            <p>Από το κατάστημά μας στη Νέα Ιωνία στην πόρτα σας, σε 1–3 εργάσιμες. Ή περάστε να τα πάρετε.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Range -->
+    <section class="section section--alt" id="range" aria-labelledby="range-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>ΤΑ ΜΑΝΙΤΑΡΙΑ ΜΑΣ</p>
+          <h2 class="display-2" id="range-title" data-reveal>Από το καθημερινό Shiitake <em>ως τη σπάνια μορχέλα.</em></h2>
+        </div>
+        <div class="range">
+          <a class="tile tile--featured" href="https://www.manitariumshop.com/collections/fresh-mushrooms" data-reveal>
+            <figure class="media">
+              <img src="https://cdn.shopify.com/s/files/1/0951/7472/1872/files/manitarium-fresh-wild-chanterelle.png?v=1793393470&amp;width=1000" alt="Φρέσκα άγρια μανιτάρια Chanterelle" loading="lazy" width="1000" height="752">
+            </figure>
+            <div class="tile-body">
+              <span class="badge">Τωρα στην εποχη τους</span>
+              <h3 class="display-3">Τα άγρια της εποχής</h3>
+              <p>Τα άγρια μανιτάρια έρχονται για λίγες εβδομάδες τον χρόνο. Όταν τελειώσουν, τελείωσαν, μέχρι την επόμενη σεζόν.</p>
+              <span class="arrow-link">Δείτε τι υπάρχει τώρα <i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+          <a class="tile" href="https://www.manitariumshop.com/collections/fresh-mushrooms" data-reveal style="--d:80ms">
+            <figure class="media ratio-4x3 media--product">
+              <img src="https://cdn.shopify.com/s/files/1/0951/7472/1872/files/manitarium-fresh-shiitake-retouched_ddc42156-e5cc-4521-8dac-ef1ae9f6e87d.png?v=1793388879&amp;width=800" alt="Φρέσκα ελληνικά μανιτάρια Shiitake Manitarium" loading="lazy" width="800" height="800">
+            </figure>
+            <div class="tile-body">
+              <h3 class="display-3">Φρέσκα</h3>
+              <p>Shiitake, King Oyster, Shimeji, Enoki. Σφιχτά, αρωματικά, ελληνικής καλλιέργειας.</p>
+              <div class="tile-foot">
+                <span class="price">από €3,00 <small>/ 250 γρ.</small></span>
+                <span class="arrow-link" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
+              </div>
+            </div>
+          </a>
+          <a class="tile" href="https://www.manitariumshop.com/collections/dried-mushrooms" data-reveal>
+            <figure class="media ratio-4x3 media--product">
+              <img src="https://cdn.shopify.com/s/files/1/0951/7472/1872/files/manitarium-product-08-00-retouched.jpg?v=1793389212&amp;width=800" alt="Αποξηραμένα άγρια μανιτάρια Porcini Manitarium" loading="lazy" width="800" height="800">
+            </figure>
+            <div class="tile-body">
+              <h3 class="display-3">Αποξηραμένα</h3>
+              <p>Porcini, μορχέλες, μαύρη τρομπέτα. Συμπυκνωμένη γεύση για όλο τον χρόνο.</p>
+              <div class="tile-foot">
+                <span class="price">από €3,30</span>
+                <span class="arrow-link" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
+              </div>
+            </div>
+          </a>
+          <a class="tile" href="https://www.manitariumshop.com/collections/powders" data-reveal style="--d:80ms">
+            <figure class="media ratio-4x3">
+              <img src="assets/img/skones.webp" alt="Σκόνη μανιταριών σε κεραμικό μπολ με ξύλινο κουτάλι, πάνω σε πλάκα σχιστόλιθου" width="1600" height="1200" loading="lazy" decoding="async">
+            </figure>
+            <div class="tile-body">
+              <h3 class="display-3">Σκόνες</h3>
+              <p>Lion's Mane, Maitake, Ganoderma, Porcini. Για ζωμούς, σάλτσες και το πρωινό σας.</p>
+              <div class="tile-foot">
+                <span class="price">από €11,00 <small>/ 100 γρ.</small></span>
+                <span class="arrow-link" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
+              </div>
+            </div>
+          </a>
+          <a class="tile" href="https://www.manitariumshop.com/collections/all" data-reveal style="--d:160ms">
+            <figure class="media ratio-4x3 media--product">
+              <img src="https://cdn.shopify.com/s/files/1/0951/7472/1872/files/manitarium-product-06-00-retouched.jpg?v=1793389140&amp;width=800" alt="Μείγμα αποξηραμένων μανιταριών Manitarium" loading="lazy" width="800" height="800">
+            </figure>
+            <div class="tile-body">
+              <h3 class="display-3">Μείγματα</h3>
+              <p>Τα αγαπημένα μας είδη μαζί, έτοιμα για το τηγάνι ή το ριζότο.</p>
+              <div class="tile-foot">
+                <span class="price">από €4,00</span>
+                <span class="arrow-link" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="range-foot">
+          <a class="btn btn--outline" href="https://www.manitariumshop.com/collections/all">Όλος ο κατάλογος <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Story -->
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container split">
+        <figure class="media ratio-4x5 story-media" data-reveal>
+          <div class="ph" role="img" aria-label="Πορτρέτο των ανθρώπων του Manitarium στο δάσος με καλάθι">
+            <span class="ph-label"><i data-lucide="camera" aria-hidden="true"></i>Φωτογραφία: πορτρέτο των ανθρώπων του Manitarium στο δάσος, με καλάθι.</span>
+          </div>
+        </figure>
+        <div class="story-copy">
+          <p class="eyebrow" data-reveal>Η ΙΣΤΟΡΙΑ ΜΑΣ</p>
+          <h2 class="display-2" id="story-title" data-reveal>Ξεκινήσαμε μαζεύοντας μανιτάρια <em>για εμάς.</em> Συνεχίζουμε για εσάς.</h2>
+          <div class="prose lead" data-reveal>
+            <p>Το Manitarium ξεκίνησε από μια αγάπη για το δάσος. Από το 2013 μαζεύουμε άγρια μανιτάρια, και εδώ και χρόνια με πιστοποίηση στη συλλογή αυτοφυών ειδών. Στην πορεία μάθαμε και την καλλιέργεια, κάνοντας σεμινάρια στο Ινστιτούτο Γεωπονικών Επιστημών.</p>
+            <p>Σήμερα, από το κατάστημά μας στη Νέα Ιωνία, φέρνουμε επιλεγμένα μανιτάρια σε σπίτια, εστιατόρια και ξενοδοχεία. Και όταν έρχεται η εποχή, ξαναβγαίνουμε στο βουνό.</p>
+          </div>
+          <blockquote class="pull-quote" data-reveal>
+            <p class="quote">«Θέλουμε να σας φέρουμε πιο κοντά στη φύση, ένα μανιτάρι τη φορά.»</p>
+            <cite>Η ομάδα του Manitarium</cite>
+          </blockquote>
+          <ol class="timeline" aria-label="Χρονολόγιο">
+            <li data-reveal><span class="year">2011</span><p>Πρώτες μανιταροεξορμήσεις στο βουνό</p></li>
+            <li data-reveal style="--d:80ms"><span class="year">2013</span><p>Ξεκινά το Manitarium</p></li>
+            <li data-reveal style="--d:160ms"><span class="year">2014</span><p>Bazaar στο Πολεμικό Μουσείο</p></li>
+            <li data-reveal style="--d:240ms"><span class="year">Σήμερα</span><p>Κατάστημα, e-shop και προμήθεια επαγγελματιών</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Cook it -->
+    <section class="section section--alt" aria-labelledby="cook-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>ΣΤΗΝ ΚΟΥΖΙΝΑ</p>
+          <h2 class="display-2" id="cook-title" data-reveal>Δεν χρειάζεστε συνταγή. <em>Χρειάζεστε ένα καλό τηγάνι.</em></h2>
+        </div>
+        <div class="cards-3 cards-3--row">
+          <article class="card" data-reveal>
+            <figure class="media ratio-3x2">
+              <img src="assets/img/cook-shiitake.webp" alt="Τηγανητά shiitake με σκόρδο πάνω σε φέτα ψωμί με προζύμι" width="1600" height="1067" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <h3 class="display-3">Shiitake στο τηγάνι</h3>
+              <p>Καυτό τηγάνι, λίγο λάδι, τα μανιτάρια σε μία στρώση. Μην τα ανακατέψετε για 2 λεπτά. Βούτυρο, σκόρδο, αλάτι στο τέλος. Πάνω σε ψωμί με προζύμι.</p>
+            </div>
+          </article>
+          <article class="card" data-reveal style="--d:80ms">
+            <figure class="media ratio-3x2">
+              <img src="assets/img/cook-risotto.webp" alt="Ριζότο με porcini σε κεραμικό πιάτο, με αποξηραμένους βολίτες δίπλα" width="1600" height="1067" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <h3 class="display-3">Ριζότο με porcini</h3>
+              <p>Βάλτε 30 γρ. αποξηραμένα porcini σε ζεστό νερό για 20 λεπτά. Το νερό τους είναι ο ζωμός σας: μην το πετάξετε.</p>
+            </div>
+          </article>
+          <article class="card" data-reveal style="--d:160ms">
+            <figure class="media ratio-3x2">
+              <img src="assets/img/cook-king-oyster.webp" alt="Ροδέλες King Oyster ψημένες σαν χτένια, χαραγμένες, με σχοινόπρασο" width="1600" height="1067" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <h3 class="display-3">King Oyster «σαν χτένια»</h3>
+              <p>Κόψτε τα κοτσάνια σε χοντρές ροδέλες, χαράξτε τα και ψήστε τα δυνατά από κάθε πλευρά. Λίγη σόγια και βούτυρο στο τέλος.</p>
+            </div>
+          </article>
+        </div>
+        <p class="section-note" data-reveal>Θέλετε ιδέες για αυτά που αγοράσατε; Ρωτήστε μας στο <a href="tel:+306942286959">694 228 6959</a>.</p>
+      </div>
+    </section>
+
+    <!-- 10. Wholesale band -->
+    <section class="section section--dark" aria-labelledby="b2b-title">
+      <div class="container band-grid">
+        <div>
+          <p class="eyebrow" data-reveal>ΓΙΑ ΕΠΑΓΓΕΛΜΑΤΙΕΣ</p>
+          <h2 class="display-2" id="b2b-title" data-reveal>Προμηθεύουμε εστιατόρια, delicatessen και ξενοδοχεία <em>όλο τον χρόνο.</em></h2>
+          <ul class="check-list" data-reveal>
+            <li><i data-lucide="check" aria-hidden="true"></i><span>Πάνω από 20 είδη, μαζί με άγρια της εποχής</span></li>
+            <li><i data-lucide="check" aria-hidden="true"></i><span>Πιστοποιημένη συλλογή, γνωστή προέλευση σε κάθε παρτίδα</span></li>
+            <li><i data-lucide="check" aria-hidden="true"></i><span>Ένας άνθρωπος στο τηλέφωνο, όχι τηλεφωνικό κέντρο</span></li>
+          </ul>
+          <div class="band-actions" data-reveal>
+            <a class="btn btn--on-dark" href="epaggelmaties.html#aitima">Ζητήστε τιμοκατάλογο <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            <a class="text-link" href="tel:+306942286959">ή καλέστε στο 694 228 6959</a>
+          </div>
+        </div>
+        <figure class="media ratio-4x5" data-reveal style="--d:120ms">
+          <img src="assets/img/b2b-chef.webp" alt="Σεφ στήνει με λαβίδα πιάτο με ψημένα μανιτάρια στο πάσο της κουζίνας" width="1280" height="1600" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 11. Delivery -->
+    <section class="section" id="paradosi" aria-labelledby="delivery-title">
+      <div class="container delivery-grid">
+        <div data-reveal>
+          <svg class="rings" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <circle class="ring" cx="200" cy="200" r="190" style="--len:1194;--d:450ms"></circle>
+            <circle class="ring" cx="200" cy="200" r="145" style="--len:912;--d:300ms"></circle>
+            <circle class="ring" cx="200" cy="200" r="95" style="--len:597;--d:150ms"></circle>
+            <circle class="ring ring--free" cx="200" cy="200" r="55" style="--len:346;--d:0ms"></circle>
+            <text x="200" y="28" text-anchor="middle">15 χλμ.</text>
+            <text x="200" y="73" text-anchor="middle">10 χλμ.</text>
+            <text x="200" y="123" text-anchor="middle">5 χλμ.</text>
+            <text x="200" y="163" text-anchor="middle">3 χλμ.</text>
+            <circle class="pin" cx="200" cy="200" r="6"></circle>
+            <text class="center-label" x="200" y="226" text-anchor="middle">Νέα Ιωνία</text>
+          </svg>
+        </div>
+        <div>
+          <p class="eyebrow" data-reveal>ΠΑΡΑΔΟΣΗ</p>
+          <h2 class="display-2" id="delivery-title" data-reveal>Ξέρετε από πριν <em>πότε και πόσο.</em></h2>
+          <table class="fees" data-reveal>
+            <caption class="visually-hidden">Κόστος παράδοσης ανά απόσταση</caption>
+            <thead>
+              <tr><th scope="col">Απόσταση</th><th scope="col">Κόστος</th><th scope="col">Δωρεάν από</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>έως 3 χλμ.</td><td class="free">Δωρεάν</td><td>—</td></tr>
+              <tr><td>3–5 χλμ.</td><td>€3</td><td>€20</td></tr>
+              <tr><td>5–10 χλμ.</td><td>€6</td><td>€30</td></tr>
+              <tr><td>10–15 χλμ.</td><td>€8</td><td>€40</td></tr>
+            </tbody>
+          </table>
+          <ul class="facts" data-reveal>
+            <li><i data-lucide="clock" aria-hidden="true"></i><div><strong>1–3 εργάσιμες</strong> <span>από την παραγγελία σας</span></div></li>
+            <li><i data-lucide="store" aria-hidden="true"></i><div><strong>Παραλαβή από το κατάστημα</strong> <span>Βυζαντίου 28, Νέα Ιωνία</span></div></li>
+            <li><i data-lucide="shopping-basket" aria-hidden="true"></i><div><strong>Χωρίς ελάχιστη παραγγελία</strong></div></li>
+          </ul>
+          <p class="fine-print" data-reveal>Το ακριβές κόστος υπολογίζεται αυτόματα στο ταμείο, με βάση τη διεύθυνσή σας.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section class="section section--alt" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-head">
+          <h2 class="display-2" id="faq-title" data-reveal>Συχνές ερωτήσεις</h2>
+          <p data-reveal>Δεν βρήκατε αυτό που ψάχνετε; Καλέστε μας στο <a class="text-link" href="tel:+306942286959">694 228 6959</a>.</p>
+        </div>
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>Σε ποιες περιοχές παραδίδετε;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Σε ακτίνα 15 χλμ. από το κατάστημά μας στη Νέα Ιωνία. Μπορείτε επίσης να παραλάβετε από το κατάστημα. Στο ταμείο βλέπετε αμέσως αν η διεύθυνσή σας εξυπηρετείται και με ποιο κόστος.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Είναι ασφαλή τα άγρια μανιτάρια;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Ναι. Η συλλογή γίνεται από πιστοποιημένους συλλέκτες και διαθέτουμε μόνο είδη που αναγνωρίζουμε με απόλυτη βεβαιότητα. Ποτέ μην τρώτε άγρια μανιτάρια από άγνωστη πηγή.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Πόσο κρατάνε τα φρέσκα μανιτάρια;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>3–5 ημέρες στο ψυγείο, σε χάρτινη σακούλα, όχι σε πλαστικό. Μην τα πλένετε πριν τα αποθηκεύσετε. Καθαρίστε τα με ένα πινέλο ή υγρό χαρτί λίγο πριν το μαγείρεμα.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Πώς χρησιμοποιώ τα αποξηραμένα;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Βάλτε τα σε ζεστό νερό για 20–30 λεπτά. Κρατήστε το νερό τους: είναι ένας έτοιμος, αρωματικός ζωμός για ριζότο, σάλτσες και σούπες.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Τι είναι οι σκόνες μανιταριών;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Αποξηραμένα μανιτάρια αλεσμένα σε σκόνη. Μια κουταλιά δίνει βάθος σε ζωμούς, σάλτσες, μαρινάδες ή στον πρωινό σας καφέ.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Πώς πληρώνω;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Οι διαθέσιμοι τρόποι πληρωμής εμφανίζονται στο ταμείο, πριν ολοκληρώσετε την παραγγελία σας.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Αν κάτι δεν είναι όπως πρέπει;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Καλέστε μας στο <a href="tel:+306942286959">694 228 6959</a> ή γράψτε μας στο <a href="mailto:manitarium.shop@gmail.com">manitarium.shop@gmail.com</a> και θα το λύσουμε.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Κάνετε χονδρική;<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-body"><div class="faq-body-inner"><p>Ναι, εξυπηρετούμε εστιατόρια, delicatessen και ξενοδοχεία. <a href="epaggelmaties.html">Δείτε τη σελίδα για επαγγελματίες</a>.</p></div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Final CTA -->
+    <section class="section" aria-labelledby="final-title">
+      <div class="container final-grid">
+        <div class="final-copy">
+          <h2 class="display-1" id="final-title" data-reveal>Το επόμενο πιάτο σας <em>ξεκινά εδώ.</em></h2>
+          <p class="lead" data-reveal>Παράδοση σε 1–3 εργάσιμες. Δωρεάν έως 3 χλμ. από τη Νέα Ιωνία.</p>
+          <div data-reveal>
+            <a class="btn btn--primary" href="https://www.manitariumshop.com/collections/all">Παραγγείλτε τώρα <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            <p class="micro">
+              <span><i data-lucide="check" aria-hidden="true"></i>Χωρίς ελάχιστη παραγγελία</span>
+              <span><i data-lucide="check" aria-hidden="true"></i>Παραλαβή και από το κατάστημα</span>
+            </p>
+          </div>
+        </div>
+        <figure class="media ratio-4x5" data-reveal style="--d:120ms">
+          <img src="assets/img/final-kalathi.webp" alt="Ψάθινο καλάθι γεμάτο φρέσκα μανιτάρια σε ξύλινο τραπέζι" width="1280" height="1600" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 14. Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand-logo" href="index.html">
+        <img src="https://www.manitariumshop.com/cdn/shop/files/manitarium_logo_2.png?height=160&amp;v=1791316328" alt="Manitarium Shop" width="56" height="56">
+      </a>
+          <p>Επιλεγμένα άγρια και καλλιεργημένα μανιτάρια, από το 2013.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Κατάστημα</h2>
+          <ul>
+            <li><a href="https://www.manitariumshop.com/collections/fresh-mushrooms">Φρέσκα</a></li>
+            <li><a href="https://www.manitariumshop.com/collections/dried-mushrooms">Αποξηραμένα</a></li>
+            <li><a href="https://www.manitariumshop.com/collections/powders">Σκόνες</a></li>
+            <li><a href="https://www.manitariumshop.com/collections/all">Όλος ο κατάλογος</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Manitarium</h2>
+          <ul>
+            <li><a href="#story">Η ιστορία μας</a></li>
+            <li><a href="epaggelmaties.html">Για επαγγελματίες</a></li>
+            <li><a href="#paradosi">Παράδοση &amp; παραλαβή</a></li>
+            <li><a href="#contact">Επικοινωνία</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact-col">
+          <h2>Επικοινωνία</h2>
+          <ul class="footer-contact">
+            <li><i data-lucide="map-pin" aria-hidden="true"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=%CE%92%CF%85%CE%B6%CE%B1%CE%BD%CF%84%CE%AF%CE%BF%CF%85+28+%CE%9D%CE%AD%CE%B1+%CE%99%CF%89%CE%BD%CE%AF%CE%B1+14234" target="_blank" rel="noopener">Βυζαντίου 28, Νέα Ιωνία 142 34</a></li>
+            <li><i data-lucide="phone" aria-hidden="true"></i><a href="tel:+306942286959">694 228 6959</a></li>
+            <li><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:manitarium.shop@gmail.com">manitarium.shop@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="newsletter">
+          <div class="footer-col"><h2>Τι βρήκαμε αυτή την εβδομάδα</h2></div>
+          <p>Ένα email όταν έρχονται νέα είδη της εποχής. Όχι spam.</p>
+          <form class="newsletter-form" action="https://www.manitariumshop.com/contact#contact_form" method="post" accept-charset="UTF-8">
+            <input type="hidden" name="form_type" value="customer">
+            <input type="hidden" name="utf8" value="✓">
+            <input type="hidden" name="contact[tags]" value="newsletter">
+            <label class="visually-hidden" for="nl-email">Το email σας</label>
+            <input id="nl-email" type="email" name="contact[email]" placeholder="Το email σας" autocomplete="email" required>
+            <button class="btn btn--on-dark" type="submit">Εγγραφή</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> MANITARIUM SHOP</p>
+        <ul>
+          <li><a href="https://www.instagram.com/manitarium" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/manitarium" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.manitariumshop.com/policies/privacy-policy">Πολιτική απορρήτου</a></li>
+          <li><a href="https://www.manitariumshop.com/policies/terms-of-service">Όροι</a></li>
+          <li><a href="https://www.manitariumshop.com/policies/refund-policy">Επιστροφές</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky action bar -->
+  <div class="mobile-bar">
+    <a class="btn btn--primary" href="https://www.manitariumshop.com/collections/all">Παραγγελία <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+    <a class="btn btn--outline call-btn" href="tel:+306942286959" aria-label="Κλήση στο 694 228 6959"><i data-lucide="phone" aria-hidden="true"></i></a>
+  </div>
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
