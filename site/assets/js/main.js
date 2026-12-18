@@ -312,6 +312,15 @@ function initHeroVideo() {
   render();
 }
 
+/* ---------- Mobile bar: hidden while the hero button is on screen ---------- */
+function initMobileBar() {
+  const bar = document.querySelector(".mobile-bar");
+  const cta = document.querySelector(".hero-actions .btn");
+  if (bar && cta && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => bar.classList.toggle("is-hidden", e.isIntersecting)).observe(cta);
+  }
+}
+
 /* ---------- Delivery zones: map ⇄ fee table ----------
    Hovering, focusing or tapping a table row lights its band on the map and
    lists that zone's areas under it; pointing at a band on the map does the
@@ -349,6 +358,12 @@ function initZones() {
   };
 
   rows.forEach((row) => {
+    /* Phones hide the map, so each row lists its own areas there */
+    const areas = document.createElement("small");
+    areas.className = "fee-areas";
+    areas.textContent = row.dataset.areas || "";
+    row.cells[0].append(areas);
+
     const pick = () => setActive(row.dataset.zone);
     row.addEventListener("pointerenter", pick);
     row.addEventListener("focus", pick);
@@ -609,6 +624,7 @@ initSheen();
 initSpotlight();
 initCountUp();
 initHeroVideo();
+initMobileBar();
 initZones();
 initAccordion();
 initWholesaleForm();

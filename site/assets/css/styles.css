@@ -248,14 +248,14 @@ svg.lucide {
   justify-content: center;
 }
 
-.section-head p {
+.section-head p:not(.eyebrow) {
   margin-top: var(--s-5);
   color: var(--graphite);
   font-size: var(--fs-lead);
   max-width: 62ch;
 }
 
-.section--dark .section-head p {
+.section--dark .section-head p:not(.eyebrow) {
   color: var(--on-dark-2);
 }
 
@@ -1208,7 +1208,12 @@ body.menu-open {
 
 @media (max-width: 560px) {
   .steps {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+  }
+
+  .step .media {
+    aspect-ratio: 1;
   }
 }
 
@@ -2690,7 +2695,7 @@ fieldset.field {
   .hero--image {
     align-items: flex-end;
     min-height: calc(100svh - 180px);
-    padding-block: 140px var(--s-6);
+    padding-block: 72px var(--s-6);
   }
 
   .hero--image::before {
@@ -3924,8 +3929,6 @@ figcaption {
     top: var(--s-4);
     bottom: auto;
     right: var(--s-4);
-    width: 40px;
-    height: 40px;
   }
 }
 
@@ -3943,5 +3946,111 @@ figcaption {
 @media (max-width: 400px) {
   .contact-card {
     padding-inline: var(--s-4);
+  }
+}
+
+/* ==========================================================================
+   30. Conversion pass
+   ========================================================================== */
+
+/* Hero: brighter button, reassurance line */
+.hero--image .btn--earth {
+  background: var(--sand);
+  color: var(--ink);
+}
+
+.hero--image .btn--earth:hover {
+  background: #e3d2ae;
+}
+
+.hero-note {
+  flex-basis: 100%;
+  font-size: 0.875rem;
+  color: rgba(247, 243, 234, 0.86);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.contrast-ask {
+  margin-top: var(--s-5);
+}
+
+.mobile-bar.is-hidden {
+  visibility: hidden;
+}
+
+/* Keyboard focus on dark areas */
+.site-footer :focus-visible,
+.section--dark :focus-visible,
+.hero--image :focus-visible {
+  outline-color: var(--sand);
+}
+
+.newsletter-form input:focus-visible {
+  outline: 2px solid var(--sand);
+  outline-offset: 2px;
+}
+
+/* Touch targets */
+.footer-col a,
+.footer-bottom a,
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Links inside a sentence keep the line height of the text */
+p .text-link {
+  min-height: 0;
+}
+
+.footer-col li + li {
+  margin-top: 0;
+}
+
+.footer-contact li {
+  align-items: center;
+}
+
+.footer-contact svg.lucide {
+  margin-top: 0;
+}
+
+/* Delivery on phones: areas in the table replace the map */
+.fee-areas {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  /* Keeps the longer label on one line down to 320px */
+  .hero--image .hero-actions .btn {
+    padding-inline: 8px;
+    font-size: clamp(0.8125rem, 3.9vw, 1rem);
+  }
+
+  .zone-card,
+  .fees--zones .zone-swatch {
+    display: none;
+  }
+
+  .fee-areas {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--graphite);
+  }
+
+  .fees--zones tbody tr,
+  .fees--zones tbody tr.is-active {
+    background-color: transparent;
+    cursor: auto;
+  }
+
+  .fees--zones td {
+    vertical-align: top;
   }
 }
