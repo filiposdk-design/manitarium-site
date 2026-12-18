@@ -1832,7 +1832,8 @@ body.menu-open {
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)) minmax(0, 1.5fr);
+  /* Contact column is as wide as its content, so the email never spills out */
+  grid-template-columns: minmax(0, 1.2fr) repeat(2, minmax(0, 0.9fr)) max-content minmax(0, 1.6fr);
   gap: var(--s-6);
   padding-bottom: var(--s-8);
 }
@@ -1945,9 +1946,9 @@ body.menu-open {
   color: var(--on-dark);
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1299px) {
   .footer-top {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr)) max-content;
   }
 
   .footer-brand,
@@ -3925,5 +3926,22 @@ figcaption {
     right: var(--s-4);
     width: 40px;
     height: 40px;
+  }
+}
+
+/* Small phones: the long email address must not widen the wholesale form */
+.form-grid > * {
+  min-width: 0;
+}
+
+.contact-card li > a,
+.contact-card li > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 400px) {
+  .contact-card {
+    padding-inline: var(--s-4);
   }
 }
