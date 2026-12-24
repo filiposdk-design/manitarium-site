@@ -4054,3 +4054,20 @@ p .text-link {
     vertical-align: top;
   }
 }
+
+/* ==========================================================================
+   31. Two sets of contact details: Manitarium (main, wholesale) and the shop
+   ========================================================================== */
+.footer-col h2.footer-shop {
+  margin-top: var(--s-5);
+}
+
+.facts a {
+  text-decoration: underline;
+  text-decoration-color: var(--hairline-lit);
+  text-underline-offset: 4px;
+}
+
+.facts a:hover {
+  color: var(--accent-deep);
+}

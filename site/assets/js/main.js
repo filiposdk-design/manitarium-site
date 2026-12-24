@@ -5,14 +5,14 @@
 /*
   Wholesale form delivery.
   - Leave web3formsKey empty: the form opens the visitor's email app with the
-    request pre-filled, addressed to the shop (works with no setup).
-  - Paste a free Web3Forms access key (https://web3forms.com, sign up with the
-    shop's email): requests are then sent directly, without leaving the page.
+    request pre-filled, addressed to Manitarium's wholesale inbox.
+  - Paste a free Web3Forms access key (https://web3forms.com, sign up with
+    manitarium.k@gmail.com): requests are then sent directly, without leaving the page.
 */
 const CONFIG = {
   web3formsKey: "",
-  inboxEmail: "manitarium.shop@gmail.com",
-  phoneDisplay: "694 228 6959",
+  inboxEmail: "manitarium.k@gmail.com",
+  phoneDisplay: "694 883 2530",
 };
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
